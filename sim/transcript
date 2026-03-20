@@ -1,0 +1,240 @@
+# vsim -c top_optimized "+UVM_TESTNAME=uart_random_test" "+ntb_random_seed=0" -coverage -do "do current_run.do" 
+# Start time: 20:10:44 on Mar 20,2026
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.uart_interface(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.uart_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.tb_top(fast)
+# Loading work.uart_interface(fast__2)
+# Loading work.uart_tx(fast)
+# Loading work.uart_rx(fast)
+# Loading D:/TOOL/QuestaSim/uvm-1.1d\win64\uvm_dpi.dll
+# do current_run.do
+# 1
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test uart_random_test...
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------------
+# Name                         Type                        Size  Value
+# --------------------------------------------------------------------
+# uvm_test_top                 uart_random_test            -     @472 
+#   uart_env_h                 uart_env                    -     @482 
+#     uart_agent_h             uart_agent                  -     @494 
+#       uart_coverage_h        uart_coverage               -     @648 
+#         analysis_imp         uvm_analysis_imp            -     @655 
+#       uart_driver_h          uart_driver                 -     @611 
+#         rsp_port             uvm_analysis_port           -     @626 
+#         seq_item_port        uvm_seq_item_pull_port      -     @618 
+#       uart_input_monitor_h   uart_input_monitor          -     @634 
+#         rx_input_port        uvm_analysis_port           -     @688 
+#         tx_input_port        uvm_analysis_port           -     @680 
+#       uart_output_monitor_h  uart_output_monitor         -     @641 
+#         output_port          uvm_analysis_port           -     @697 
+#       uart_scoreboard_h      uart_scoreboard             -     @663 
+#         analysis_imp         uvm_analysis_imp            -     @670 
+#         rx_input_f           uvm_tlm_analysis_fifo #(T)  -     @752 
+#           analysis_export    uvm_analysis_imp            -     @791 
+#           get_ap             uvm_analysis_port           -     @783 
+#           get_peek_export    uvm_get_peek_imp            -     @767 
+#           put_ap             uvm_analysis_port           -     @775 
+#           put_export         uvm_put_imp                 -     @759 
+#         tx_input_f           uvm_tlm_analysis_fifo #(T)  -     @705 
+#           analysis_export    uvm_analysis_imp            -     @744 
+#           get_ap             uvm_analysis_port           -     @736 
+#           get_peek_export    uvm_get_peek_imp            -     @720 
+#           put_ap             uvm_analysis_port           -     @728 
+#           put_export         uvm_put_imp                 -     @712 
+#       uart_sequencer_h       uart_sequencer              -     @502 
+#         rsp_export           uvm_analysis_export         -     @509 
+#         seq_item_export      uvm_seq_item_pull_imp       -     @603 
+#         arbitration_queue    array                       0     -    
+#         lock_queue           array                       0     -    
+#         num_last_reqs        integral                    32    'd1  
+#         num_last_rsps        integral                    32    'd1  
+# --------------------------------------------------------------------
+# 
+# UVM_INFO ../verif/test/uart_test.svh(113) @ 0: uvm_test_top [TEST] === DAY2: uart_random_test ===
+# UVM_INFO ../verif/seq/uart_sequence.svh(186) @ 0: uvm_test_top.uart_env_h.uart_agent_h.uart_sequencer_h@@seq [UART_SEQ] *** RANDOM: 4 directed + 50 random ***
+# UVM_INFO ../verif/tb/uart_interface.sv(108) @ 907382: reporter [UART_IF] DUT Reset done
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 907382: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x00 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 83349518: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x00
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 87867910: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x00 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 170310046: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x00
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 209383026: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xff frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 291825162: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xff
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 296343554: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xff frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 378785690: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xff
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 417858670: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x9f frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 500300806: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x9f
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 539373786: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xf9 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 621815922: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xf9
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 626334314: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x8d frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 708776450: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x8d
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 747849430: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xd8 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 830291566: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xd8
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 869364546: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x99 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 951806682: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x99
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 956325074: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xda frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 1038767210: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xda
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1043285602: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x58 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 1125727738: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x58
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1164800718: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xf8 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 1247242854: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xf8
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1286315834: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xcd frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 1368757970: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xcd
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1373276362: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x34 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 1455718498: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x34
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1494791478: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x0a frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 1577233614: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x0a
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1581752006: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x3a frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 1664194142: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x3a
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1703267122: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x18 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 1785709258: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x18
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1790227650: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xf9 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 1872669786: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xf9
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1877188178: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xe3 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 1959630314: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xe3
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 1998703294: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xaa frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 2081145430: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xaa
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 2085663822: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xe0 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 2168105958: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xe0
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 2172624350: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x4e frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 2255066486: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x4e
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 2294139466: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x8a frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 2376581602: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x8a
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 2415654582: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x61 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 2498096718: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x61
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 2537169698: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x98 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 2619611834: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x98
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 2624130226: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x16 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 2706572362: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x16
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 2711090754: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x4c frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 2793532890: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x4c
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 2832605870: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x4f frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 2915048006: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x4f
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 2919566398: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x2e frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 3002008534: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x2e
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3041081514: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x31 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 3123523650: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x31
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3128042042: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x4c frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 3210484178: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x4c
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3249557158: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xec frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 3331999294: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xec
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3371072274: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x13 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 3453514410: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x13
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3492587390: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xc9 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 3575029526: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xc9
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3579547918: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xc5 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 3661990054: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xc5
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3666508446: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x55 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 3748950582: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x55
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3788023562: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x29 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 3870465698: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x29
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3909538678: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x7c frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 3991980814: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x7c
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 3996499206: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x2d frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 4078941342: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x2d
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 4083459734: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xc3 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 4165901870: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xc3
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 4170420262: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xfb frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 4252862398: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xfb
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 4291935378: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xb6 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 4374377514: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xb6
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 4413450494: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xc1 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 4495892630: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xc1
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 4534965610: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x07 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 4617407746: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x07
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 4656480726: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xfe frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 4738922862: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xfe
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 4777995842: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x79 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 4860437978: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x79
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 4864956370: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x5f frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 4947398506: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x5f
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 4951916898: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x41 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 5034359034: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x41
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 5038877426: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0x20 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 5121319562: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0x20
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 5125837954: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x77 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 5208280090: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x77
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 5247353070: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xf3 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 5329795206: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xf3
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 5368868186: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0x7c frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 5451310322: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0x7c
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 5490383302: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=RX data=0xa2 frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(80) @ 5572825438: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] RX PASS: 0xa2
+# UVM_INFO ../verif/env/uart_driver.svh(28) @ 5611898418: uvm_test_top.uart_env_h.uart_agent_h.uart_driver_h [UART_DRIVER] Driving: dir=TX data=0xaa frame_err=0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(61) @ 5694340554: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] TX PASS: 0xaa
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 5698858946: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../verif/env/uart_coverage.svh(52) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_coverage_h [UART_COV] ============ COVERAGE REPORT ============
+# UVM_INFO ../verif/env/uart_coverage.svh(53) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_coverage_h [UART_COV]   Total samples : 54
+# UVM_INFO ../verif/env/uart_coverage.svh(54) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_coverage_h [UART_COV]   uart_cov      : 94.44%
+# UVM_INFO ../verif/env/uart_coverage.svh(56) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_coverage_h [UART_COV] =========================================
+# UVM_INFO ../verif/env/uart_scoreboard.svh(87) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] ========================================
+# UVM_INFO ../verif/env/uart_scoreboard.svh(88) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB]   TX PASS : 25
+# UVM_INFO ../verif/env/uart_scoreboard.svh(89) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB]   TX FAIL : 0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(90) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB]   RX PASS : 29
+# UVM_INFO ../verif/env/uart_scoreboard.svh(91) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB]   RX FAIL : 0
+# UVM_INFO ../verif/env/uart_scoreboard.svh(92) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB] ========================================
+# UVM_INFO ../verif/env/uart_scoreboard.svh(94) @ 5698858946: uvm_test_top.uart_env_h.uart_agent_h.uart_scoreboard_h [UART_SCB]   *** ALL TESTS PASSED ***
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  127
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST]     1
+# [TEST_DONE]     1
+# [UART_COV]     4
+# [UART_DRIVER]    54
+# [UART_IF]     1
+# [UART_SCB]    61
+# [UART_SEQ]     1
+# [UVMTOP]     1
+# ** Note: $finish    : D:/TOOL/QuestaSim/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 5698858946 ps  Iteration: 61  Instance: /tb_top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at D:/TOOL/QuestaSim/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# Stopped at D:/TOOL/QuestaSim/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# End time: 20:10:57 on Mar 20,2026, Elapsed time: 0:00:13
+# Errors: 0, Warnings: 0

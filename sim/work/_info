@@ -1,0 +1,214 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/Toturials/Ky 8/Seminar_Egg_Fresh/UVM_UART_Verifacation/sim
+vtb_top
+Z1 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z2 DXx6 mtiUvm 7 uvm_pkg 0 22 8V[`8]Q0W57le7Z>zYaAj1
+Z3 DXx4 work 8 uart_pkg 0 22 ;@@zkQ2j_@_7c[9L0gCGS3
+Z4 !s110 1774012234
+!i10b 1
+!s100 ;l`NKT9Ra]GO^GDWz5a2Z0
+I^9jKMG;]SLMQ7GSBm^BGE0
+S1
+Z5 dD:/Toturials/Ky_8/Seminar_Egg_Fresh/UVM_UART_Verifacation/sim
+w1773555983
+8../verif/tb/tb_top.sv
+F../verif/tb/tb_top.sv
+Z6 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+Z7 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+Z8 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+Z9 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+Z10 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+Z11 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+Z12 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+Z13 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+Z14 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+Z15 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+Z16 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+Z17 FD:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+!i122 55
+L0 7 6518
+Z18 VDg1SIo80bB@j0V0VzS_@n1
+Z19 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z20 !s108 1774012234.000000
+Z21 !s107 D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../verif/tb/tb_top.sv|../verif/tb/uart_interface.sv|
+Z22 !s90 -sv|+incdir+../verif/env|+incdir+../verif/seq|+incdir+../verif/test|+incdir+../verif/tb|../verif/tb/uart_interface.sv|../verif/tb/tb_top.sv|
+!i113 0
+Z23 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z24 !s92 -sv +incdir+../verif/env +incdir+../verif/seq +incdir+../verif/test +incdir+../verif/tb -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z25 tCvgOpt 0
+Ttop_optimized
+!s11d uart_pkg D:/Toturials/Ky_8/Seminar_Egg_Fresh/UVM_UART_Verifacation/sim/work 1 uart_interface 1 D:/Toturials/Ky_8/Seminar_Egg_Fresh/UVM_UART_Verifacation/sim/work 
+!s110 1774012237
+V=LWQ`P_PDSc2Xe^Ij`K]@2
+04 6 4 work tb_top fast 0
+!s102 +cover=sbfec
+!s124 OEM100
+o+acc +cover=sbfec
+R25
+ntop_optimized
+OL;O;2021.1;73
+Yuart_interface
+R1
+R2
+R3
+R4
+!i10b 1
+!s100 5dZ?]jN9dYD^87@>m0bA_0
+I[Ff>gIB<`DN6ghT9fgO2S2
+S1
+R5
+w1773558681
+8../verif/tb/uart_interface.sv
+F../verif/tb/uart_interface.sv
+R6
+R7
+R8
+R9
+R10
+R11
+R12
+R13
+R14
+R15
+R16
+R17
+!i122 55
+L0 8 0
+R18
+R19
+r1
+!s85 0
+31
+R20
+R21
+R22
+!i113 0
+R23
+R24
+R25
+Xuart_pkg
+!s115 uart_interface
+R1
+R2
+R4
+!i10b 1
+!s100 >P<3DbdWX6lG3zXn77oX=1
+I;@@zkQ2j_@_7c[9L0gCGS3
+S1
+R5
+w1773557496
+8../verif/env/uart_pkg.sv
+F../verif/env/uart_pkg.sv
+R6
+R7
+R8
+R9
+R10
+R11
+R12
+R13
+R14
+R15
+R16
+R17
+F../verif/env/uart_agent_config.svh
+F../verif/seq/uart_seq_item.svh
+F../verif/env/uart_sequencer.svh
+F../verif/env/uart_driver.svh
+F../verif/env/uart_input_monitor.svh
+F../verif/env/uart_output_monitor.svh
+F../verif/env/uart_coverage.svh
+F../verif/env/uart_scoreboard.svh
+F../verif/env/uart_agent.svh
+F../verif/env/uart_env.svh
+F../verif/seq/uart_sequence.svh
+F../verif/test/uart_test.svh
+!i122 54
+L0 5 0
+V;@@zkQ2j_@_7c[9L0gCGS3
+R19
+r1
+!s85 0
+31
+R20
+!s107 ../verif/test/uart_test.svh|../verif/seq/uart_sequence.svh|../verif/env/uart_env.svh|../verif/env/uart_agent.svh|../verif/env/uart_scoreboard.svh|../verif/env/uart_coverage.svh|../verif/env/uart_output_monitor.svh|../verif/env/uart_input_monitor.svh|../verif/env/uart_driver.svh|../verif/env/uart_sequencer.svh|../verif/seq/uart_seq_item.svh|../verif/env/uart_agent_config.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|D:/TOOL/QuestaSim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../verif/env/uart_pkg.sv|
+!s90 -sv|+incdir+../verif/env|+incdir+../verif/seq|+incdir+../verif/test|+incdir+../verif/tb|../verif/env/uart_pkg.sv|
+!i113 0
+R23
+R24
+R25
+vuart_rx
+R1
+R4
+!i10b 1
+!s100 o=5W>i?fA72YD?F1mkho=2
+I521gKFiGOl@bCjgoC]IeE2
+S1
+R5
+w1774012217
+8../rtl/uart_rx.sv
+F../rtl/uart_rx.sv
+!i122 53
+L0 1 145
+R18
+R19
+r1
+!s85 0
+31
+R20
+!s107 ../rtl/uart_rx.sv|
+!s90 -sv|../rtl/uart_rx.sv|
+!i113 0
+R23
+R25
+vuart_tx
+R1
+!s110 1774012233
+!i10b 1
+!s100 9hV_aQgfGFg92^ZN>h`bf3
+IO6?mLQR1GiH4EYbg]35N>2
+S1
+R5
+w1774012230
+8../rtl/uart_tx.sv
+F../rtl/uart_tx.sv
+!i122 52
+L0 1 133
+R18
+R19
+r1
+!s85 0
+31
+!s108 1774012233.000000
+!s107 ../rtl/uart_tx.sv|
+!s90 -sv|../rtl/uart_tx.sv|
+!i113 0
+R23
+R25
